@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoniDent | Consultorio Odontológico</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --gris-malva: #c0b6be;
+            --azul-clinico: #308bb7;
+            --rosado-terroso: #9b7e80;
+            --blanco: #ffffff;
+            --gris-suave: #f8f9fa;
+        }
+
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; color: #444; line-height: 1.6; scroll-behavior: smooth; }
+        
+        /* Navegación */
+        header { 
+            background: var(--blanco); padding: 15px 5%; display: flex; justify-content: space-between; 
+            align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { color: var(--azul-clinico); font-size: 28px; font-weight: bold; text-decoration: none; }
+        .logo span { color: var(--rosado-terroso); }
+        nav a { margin-left: 20px; text-decoration: none; color: var(--azul-clinico); font-weight: 600; transition: 0.3s; }
+        nav a:hover { color: var(--rosado-terroso); }
+
+        /* Banner Principal */
+        .hero { 
+            background: linear-gradient(rgba(48, 139, 183, 0.8), rgba(192, 182, 190, 0.6)), 
+                        url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80'); 
+            height: 500px; background-size: cover; background-position: center;
+            color: var(--blanco); display: flex; flex-direction: column; justify-content: center; 
+            align-items: center; text-align: center; padding: 0 20px;
+        }
+        .hero h1 { font-size: 48px; margin-bottom: 10px; }
+
+        /* Staff Profesional */
+        .staff { padding: 80px 10%; text-align: center; background: var(--blanco); }
+        .grid-staff { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 40px; }
+        .doctor-card { 
+            background: var(--gris-suave); padding: 40px; border-radius: 20px; 
+            border-top: 5px solid var(--gris-malva); transition: 0.3s;
+        }
+        .doctor-card:hover { transform: translateY(-10px); border-top-color: var(--azul-clinico); }
+        .doctor-card img { 
+            width: 180px; height: 180px; border-radius: 50%; object-fit: cover; 
+            border: 5px solid var(--blanco); margin-bottom: 20px;
+        }
+        .cop-tag { background: var(--azul-clinico); color: var(--blanco); padding: 5px 15px; border-radius: 20px; font-size: 14px; display: inline-block; margin-top: 10px; }
+
+        /* Servicios */
+        .services { padding: 80px 10%; background: var(--gris-malva); color: white; text-align: center; }
+        .grid-services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 40px; }
+        .s-card { background: var(--blanco); padding: 30px; border-radius: 15px; color: #444; }
+        .s-card i { font-size: 40px; color: var(--azul-clinico); margin-bottom: 15px; }
+
+        /* Contacto */
+        .contact { padding: 80px 10%; text-align: center; background: var(--blanco); }
+        .whatsapp-buttons { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin: 30px 0; }
+        .btn-ws { 
+            background: #25d366; color: white; padding: 15px 30px; 
+            text-decoration: none; border-radius: 50px; font-weight: bold;
+            display: flex; align-items: center; gap: 10px; transition: 0.3s;
+        }
+        .btn-ws.dr-carlos { background: var(--azul-clinico); }
+        .btn-ws:hover { transform: scale(1.05); opacity: 0.9; }
+
+        /* Footer */
+        footer { background: var(--rosado-terroso); color: var(--blanco); padding: 40px 10%; text-align: center; }
+        .social-icons a { color: var(--blanco); font-size: 24px; margin: 0 15px; }
+        .address-text { margin: 15px 0; opacity: 0.9; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 32px; }
+            .whatsapp-buttons { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">Boni<span>Dent</span></a>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#staff">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <h1>BoniDent</h1>
+    <p>Excelencia Odontológica con Calidez Humana</p>
+</section>
+
+<section class="staff" id="staff">
+    <h2 style="color: var(--azul-clinico);">Nuestro Staff Profesional</h2>
+    <div class="grid-staff">
+        <div class="doctor-card">
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=300&h=300" alt="Dra. Rosita Bonifacio">
+            <h3>Dra. Rosita Morelia Bonifacio Uriol</h3>
+            <p>Odontóloga Especialista</p>
+            <span class="cop-tag">COP 55783</span>
+        </div>
+
+        <div class="doctor-card">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=300&h=300" alt="Dr. Carlos Quiroz">
+            <h3>Dr. Carlos Alberto Quiroz Cabrera</h3>
+            <p>Odontólogo Especialista</p>
+            <span class="cop-tag">COP 61589</span>
+        </div>
+    </div>
+</section>
+
+<section class="services" id="servicios">
+    <h2>Especialidades</h2>
+    <div class="grid-services">
+        <div class="s-card">
+            <i class="fas fa-tooth"></i>
+            <h3>Odontología General</h3>
+            <p>Limpiezas y curaciones estéticas.</p>
+        </div>
+        <div class="s-card">
+            <i class="fas fa-smile"></i>
+            <h3>Estética Dental</h3>
+            <p>Diseño de sonrisa y blanqueamientos.</p>
+        </div>
+        <div class="s-card">
+            <i class="fas fa-teeth"></i>
+            <h3>Ortodoncia</h3>
+            <p>Brackets y alineación dental.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contacto">
+    <h2 style="color: var(--rosado-terroso);">Reserva tu Cita</h2>
+    <p>Haz clic en cualquiera de nuestros números de atención:</p>
+    
+    <div class="whatsapp-buttons">
+        <a href="https://wa.me/51944674726" class="btn-ws" target="_blank">
+            <i class="fab fa-whatsapp"></i> Dra. Rosita: 944 674 726
+        </a>
+        <a href="https://wa.me/51928600403" class="btn-ws dr-carlos" target="_blank">
+            <i class="fab fa-whatsapp"></i> Dr. Carlos: 928 600 403
+        </a>
+    </div>
+
+    <div style="margin-top: 20px;">
+        <p><strong>📍 Ubicación:</strong> Urb. Manuel Arévalo – Etapa III, Mz. T Lt. 33, Trujillo.</p>
+    </div>
+</section>
+
+<footer>
+    <div class="social-icons">
+        <a href="https://www.facebook.com/search/top?q=Consultorio%20Odontol%C3%B3gico%20BoniDent" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/bonident_/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p class="address-text">Consultorio Odontológico BoniDent &copy; 2026</p>
+</footer>
+
+</body>
+</html>
